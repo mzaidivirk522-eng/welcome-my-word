@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Welcome My Word | Learn & Grow</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f4f7fc;color:#17243b}
+header{background:#102849;color:white;padding:22px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.logo{font-size:23px;font-weight:bold}
+nav a{color:white;text-decoration:none;margin:0 9px;font-size:14px}
+.hero{background:linear-gradient(120deg,#102849,#2768bd);color:white;padding:65px 8%;text-align:center}
+.hero h1{font-size:38px;margin-bottom:15px}
+.hero p{font-size:17px;line-height:1.6;max-width:600px;margin:auto}
+.btn{display:inline-block;background:#ffca55;color:#17243b;padding:13px 22px;border-radius:8px;text-decoration:none;font-weight:bold;margin-top:23px}
+section{padding:45px 7%}
+.heading{text-align:center;font-size:27px;margin-bottom:25px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.card{background:white;padding:25px;border-radius:13px;box-shadow:0 5px 20px #17243b10}
+.card .emoji{font-size:35px;margin-bottom:14px}
+.card h3{margin-bottom:10px}
+.card p{color:#657188;line-height:1.5;font-size:14px}
+.card a{display:inline-block;margin-top:15px;color:#2163bd;font-weight:bold;text-decoration:none}
+.quiz{background:#e7efff;text-align:center;border-radius:15px;padding:30px}
+.quiz button{padding:11px 18px;margin:7px;border:0;border-radius:7px;background:#245db5;color:white;cursor:pointer}
+#result{margin-top:15px;font-weight:bold}
+footer{background:#102849;color:white;text-align:center;padding:25px;line-height:1.8}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">Welcome My Word</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#resources">Resources</a>
+<a href="#quiz">Quiz</a>
+<a href="#tips">Tips</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<h1>Learn More. Grow More.</h1>
+<p>Your learning journey starts here. Discover free study resources, practice quizzes and useful tips to improve your knowledge.</p>
+<a class="btn" href="#resources">Explore Learning</a>
+</div>
+
+<section id="resources">
+<h2 class="heading">Explore Our Learning Resources</h2>
+<div class="cards">
+<div class="card">
+<div class="emoji">📚</div>
+<h3>Study Notes</h3>
+<p>Simple explanations and organized notes to make learning easier.</p>
+<a href="#tips">Explore Notes →</a>
+</div>
+<div class="card">
+<div class="emoji">📝</div>
+<h3>Practice Quizzes</h3>
+<p>Test your knowledge with interactive questions and instant feedback.</p>
+<a href="#quiz">Start Quiz →</a>
+</div>
+<div class="card">
+<div class="emoji">📖</div>
+<h3>Study Guides</h3>
+<p>Useful learning guides to help you understand different subjects.</p>
+<a href="#tips">Explore Guides →</a>
+</div>
+<div class="card">
+<div class="emoji">💡</div>
+<h3>Learning Tips</h3>
+<p>Discover practical ways to improve your study habits.</p>
+<a href="#tips">Read Tips →</a>
+</div>
+</div>
+</section>
+
+<section id="quiz">
+<div class="quiz">
+<h2>Quick Knowledge Challenge</h2>
+<p style="margin:15px">Which language is used to structure web pages?</p>
+<button onclick="answer(false)">Python</button>
+<button onclick="answer(true)">HTML</button>
+<button onclick="answer(false)">C++</button>
+<div id="result"></div>
+</div>
+</section>
+
+<section id="tips">
+<h2 class="heading">Smart Learning Tips</h2>
+<div class="cards">
+<div class="card">
+<h3>🎯 Set Clear Goals</h3>
+<p>Decide what you want to learn before starting your study session.</p>
+</div>
+<div class="card">
+<h3>⏰ Manage Your Time</h3>
+<p>Create a simple study schedule and take regular breaks.</p>
+</div>
+<div class="card">
+<h3>🔄 Revise Regularly</h3>
+<p>Review previous lessons to strengthen your understanding.</p>
+</div>
+</div>
+</section>
+
+<footer>
+<h3>Welcome My Word</h3>
+<p>Learn More. Grow More.</p>
+<p>Knowledge opens new doors.</p>
+<p>© 2026 Welcome My Word</p>
+</footer>
+
+<script>
+function answer(correct){
+document.getElementById("result").textContent =
+correct ? "Correct! Great job! 🎉" : "Not quite! The correct answer is HTML.";
+}
+</script>
+</body>
+</html>
